@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" class="icone-fourche">
+  <!-- le point de départ -->
+  <circle cx="10" cy="50" r="6" fill="#5c9186"/>
+
+  <!-- la tige principale -->
+  <line x1="16" y1="50" x2="55" y2="50" stroke="#5c9186" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- la barre verticale qui ouvre les 3 branches (comme sur le croquis) -->
+  <line x1="55" y1="20" x2="55" y2="80" stroke="#5c9186" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- les 3 branches vers Actualités / Réalisation / Contact -->
+  <line x1="55" y1="20" x2="150" y2="20" stroke="#5c9186" stroke-width="4" stroke-linecap="round"/>
+  <line x1="55" y1="50" x2="150" y2="50" stroke="#5c9186" stroke-width="4" stroke-linecap="round"/>
+  <line x1="55" y1="80" x2="150" y2="80" stroke="#5c9186" stroke-width="4" stroke-linecap="round"/>
+</svg>

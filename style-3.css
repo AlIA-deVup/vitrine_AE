@@ -1,0 +1,517 @@
+/* ===== Automateit Engineering — thème sombre ===== */
+
+:root {
+  --noir: #0e0e0e;
+  --noir-clair: rgba(96, 145, 40, 0.2);
+  --vert: #3d6b60;
+  --vert-clair: #5c9186;
+  --bleu: #17325c;
+  --blanc: #f4f4f4;
+  --gris: #c9c9c9;
+  --bar: lab(54.96% -33.68 47.89);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--noir);
+  color: var(--blanc);
+}
+
+h2 {
+  color: var(--vert-clair);
+  border-bottom: 2px solid var(--vert);
+  display: inline-block;
+  padding-bottom: 4px;
+  margin: 0 0 16px;
+}
+
+/* ---- Navigation ---- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bar);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--vert);
+}
+
+.logo-mini {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+  /* logo transparent, pas de fond ni de recadrage */
+}
+
+.menu-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.point {
+  width: 34px;
+  height: 22px;
+}
+
+.menu-liste {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-liste a {
+  color: var(--blanc);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu-liste a:hover {
+  color: var(--vert-clair);
+}
+
+.drapeaux {
+  display: flex;
+  gap: 6px;
+}
+
+.drapeau {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 4px;
+}
+
+.drapeau:hover {
+  background: var(--vert);
+}
+
+/* Sur mobile : le menu se déplie sous forme de liste */
+@media (max-width: 700px) {
+  .menu-liste {
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--vert-clair);
+    border: 1px solid var(--vert);
+    padding: 12px 20px;
+    gap: 14px;
+    display: none;
+  }
+
+  .menu-liste.ouvert {
+    display: flex;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 3000px) {
+
+  .menu-toggle {
+    display: none;
+  }
+
+}
+
+/* ---- Hero : occupe tout l'écran, sur téléphone, tablette et machine ---- */
+.hero {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+}
+
+.hero-voile {
+  background: rgba(10, 10, 10, 0.72);
+  backdrop-filter: blur(3px);
+  padding: 40px 28px;
+  border-radius: 10px;
+  max-width: 90%;
+}
+
+/* Police massive et grasse, dans l'esprit de la page "Deezer" fournie en exemple */
+.hero-voile h1 {
+  font-family: Impact, 'Arial Black', Haettenschweiler, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  font-size: clamp(2.4rem, 9vw, 5.5rem);
+  color: var(--blanc);
+  margin: 0 0 20px;
+}
+
+.hero-tagline {
+  font-family: Impact, 'Arial Black', Haettenschweiler, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(1rem, 3vw, 1.6rem);
+  color: var(--vert-clair);
+  max-width: 560px;
+  margin: 0 auto;
+  letter-spacing: 0.02em;
+}
+
+/* ---- Rubriques ---- */
+.rubrique {
+  padding: 40px 16px;
+}
+
+/* À propos et contact occupent tout l'écran, sur tous les formats */
+.plein-ecran {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.rubrique-bleue {
+  background: var(--bleu);
+}
+
+.rubrique-bleue p {
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Différenciation de la taille du texte selon la largeur d'écran */
+@media (min-width: 700px) {
+  .rubrique-bleue p {
+    font-size: 1.15rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  .rubrique-bleue p {
+    font-size: 1.3rem;
+    line-height: 1.8;
+  }
+
+  .rubrique-bleue h2 {
+    font-size: 2.2rem;
+  }
+}
+
+/* ---- Rangée de logos partenaires (défilante horizontalement) ---- */
+.partenaires-titre {
+  color: -- vert;
+  font-size: 1.2rem;
+  margin: 32px 0 12px;
+}
+
+.rangee-logos {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding: 12px 6px;
+  max-width: 1000px;
+}
+
+.rangee-logos::-webkit-scrollbar {
+  height: 6px;
+}
+
+.rangee-logos::-webkit-scrollbar-thumb {
+  background: var(--vert-clair);
+  border-radius: 3px;
+}
+
+.logo-partenaire {
+  flex: 0 0 auto;
+  height: 245px;
+  width: auto;
+  max-width: 1200px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px;
+}
+
+/* Tablette : logos en grille de 2 colonnes */
+@media (min-width: 701px) and (max-width: 1024px) {
+  .rangee-logos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    overflow-x: visible;
+    max-width: 100%;
+  }
+
+  .logo-partenaire {
+    height: auto;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* Téléphone : un seul logo par ligne, empilés verticalement */
+@media (max-width: 700px) {
+  .rangee-logos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: visible;
+    overflow-y: visible;
+    gap: 16px;
+    padding: 12px 6px;
+    max-width: 100%;
+  }
+
+  .rangee-logos::-webkit-scrollbar {
+    height: 2px;
+  }
+
+  .rangee-logos::-webkit-scrollbar-thumb {
+    background: var(--vert-clair);
+    border-radius: 1px;
+  }
+
+  .logo-partenaire {
+    height: auto;
+    width: 50%;
+    max-width: 220px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 4px;
+    padding: 6px;
+  }
+}
+
+/* ---- Rangée défilante (Services / Actualités / Réalisations) ---- */
+.rangee-defilante {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding: 6px 6px 16px;
+  scroll-snap-type: x mandatory;
+}
+
+.rangee-defilante::-webkit-scrollbar {
+  height: 6px;
+}
+
+.rangee-defilante::-webkit-scrollbar-thumb {
+  background: var(--vert);
+  border-radius: 3px;
+}
+
+.carte {
+  flex: 0 0 260px;
+  scroll-snap-align: start;
+  background: var(--noir-clair);
+  border: 1px solid var(--vert);
+  border-radius: 8px;
+  padding: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.carte h3 {
+  color: var(--blanc);
+  margin: 6px 0 10px;
+  font-size: 1.05rem;
+}
+
+.carte p {
+  color: var(--gris);
+  line-height: 1.4;
+  font-size: 0.92rem;
+}
+
+.carte-etiquette {
+  display: inline-block;
+  background: var(--vert);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin: 0 0 8px;
+}
+
+.carte-produit {
+  text-align: center;
+}
+
+.carte-texte {
+  color: var(--gris);
+}
+
+/* Image uniforme partout : même hauteur, même recadrage, mêmes coins */
+.carte-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 0 0 10px;
+  display: block;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Effet "machine" : la carte s'illumine et grossit légèrement au survol */
+@media (hover: hover) {
+  .carte:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 0 18px var(--vert-clair);
+    border-color: var(--vert-clair);
+  }
+
+  .carte-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 14px var(--vert-clair);
+  }
+}
+
+/* Sur mobile : la rangée devient verticale, les cartes apparaissent au défilement */
+@media (max-width: 700px) {
+  .rangee-defilante {
+    flex-direction: column;
+    overflow-x: visible;
+  }
+
+  .carte {
+    flex-basis: auto;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .carte.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---- Liens en bouton (jamais soulignés, jamais bleus) ---- */
+.lien-bouton {
+  display: inline-block;
+  background: var(--vert);
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin-top: 6px;
+  transition: background 0.2s ease;
+}
+
+.lien-bouton:hover {
+  background: var(--vert-clair);
+}
+
+/* ---- Pied de page / contact ---- */
+.pied-contact {
+  background: var(--vert);
+  padding: 40px 16px;
+}
+
+.pied-contact h2 {
+  color: var(--blanc);
+  border-bottom-color: var(--noir);
+}
+
+.contact-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+@media (min-width: 700px) {
+  .contact-grille {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 900px;
+  }
+}
+
+.contact-case {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: var(--blanc);
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+a.contact-case:hover {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.contact-case svg {
+  width: 28px;
+  height: 28px;
+  fill: var(--blanc);
+  margin-bottom: 8px;
+}
+
+.contact-case p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 1100px) {
+  .contact-case svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .contact-case p {
+    font-size: 1rem;
+  }
+}
+
+.reseaux {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 24px 0 8px;
+}
+
+.icone-reseau svg {
+  width: 26px;
+  height: 26px;
+  fill: var(--bleu);
+  background: var(--blanc);
+  border-radius: 50%;
+  padding: 6px;
+  transition: transform 0.2s ease;
+}
+
+.icone-reseau:hover svg {
+  fill: var(--noir);
+  transform: scale(1.1);
+}
+
+.copyright {
+  text-align: center;
+  font-size: 0.8rem;
+  margin-top: 12px;
+  color: var(--blanc);
+}

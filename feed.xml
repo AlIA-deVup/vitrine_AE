@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Automateit Engineering — Actualités</title>
+  <link>https://alia-devup.github.io/vitrine/</link>
+  <description>Actualités d'Automateit Engineering SARL (social, technologie, relationnel)</description>
+  <language>fr</language>
+
+  <item>
+    <title>Conférence "Get Your Way" — Orientation scolaire et socioprofessionnelle</title>
+    <link>https://alia-devup.github.io/vitrine/#actualites</link>
+    <description>Conférence sur les TIC, l'électricité, la cybersécurité et le réseau informatique, animée par le Dr ASSALA Pascal Dieu Seul. Réservations : 1000 FCFA (élève) / 5000 FCFA (autres).</description>
+    <category>Social</category>
+    <pubDate>Mon, 27 Jul 2026 08:00:00 +0100</pubDate>
+    <guid isPermaLink="false">ae-2026-conference-get-your-way</guid>
+  </item>
+
+  <item>
+    <title>Montée en gamme de la production de cartes électroniques</title>
+    <link>https://alia-devup.github.io/vitrine/#actualites</link>
+    <description>Renforcement des capacités de production de circuits imprimés (pose SMT/THT) et développement de nouveaux automatismes embarqués.</description>
+    <category>Technologie</category>
+    <pubDate>Mon, 27 Jul 2026 08:00:00 +0100</pubDate>
+    <guid isPermaLink="false">ae-2026-production-cartes</guid>
+  </item>
+
+  <item>
+    <title>Nouveaux partenariats et sourcing Chine-Cameroun</title>
+    <link>https://alia-devup.github.io/vitrine/#actualites</link>
+    <description>Élargissement du réseau de partenaires chinois dans le cadre de l'activité d'import-export, pour diversifier l'offre de produits et de formations.</description>
+    <category>Relationnel</category>
+    <pubDate>Mon, 27 Jul 2026 08:00:00 +0100</pubDate>
+    <guid isPermaLink="false">ae-2026-partenariats</guid>
+  </item>
+
+</channel>
+</rss>

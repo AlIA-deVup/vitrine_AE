@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr" id="page">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automateit Engineering SARL</title>
+  <meta name="description"
+    content="Automateit Engineering SARL — ingénierie, automatismes et systèmes embarqués, Mfou, Cameroun">
+  <link rel="alternate" type="application/rss+xml" title="Actualités Automateit Engineering" href="feed.xml">
+  <link rel="stylesheet" href="style-3.css">
+</head>
+
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar" id="haut">
+    <img src="AE_logo_transparent.png" alt="Logo AE" class="logo-mini">
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menuListe">
+      <img src="menu-fork.png" alt="Ouvrir le menu" class="point">
+    </button>
+
+    <ul class="menu-liste" id="menuListe">
+      <li><a href="#services" data-i18n="nav-services">Nos services</a></li>
+      <li><a href="#actualites" data-i18n="nav-actualites">Actualités</a></li>
+      <li><a href="#realisations" data-i18n="nav-realisations">Réalisations</a></li>
+      <li><a href="#apropos" data-i18n="nav-apropos">À propos</a></li>
+      <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
+      <li><a href="https://alia-devup-github.io/vitrine/feed.xml" data-i18n="nav-about">Abonnez-vous</a></li>
+      <li class="drapeaux">
+        <button class="drapeau" data-lang="en" title="English">🇬🇧</button>
+        <button class="drapeau" data-lang="zh" title="中文">🇨🇳</button>
+        <button class="drapeau" data-lang="fr" title="Français">🇫🇷</button>
+      </li>
+    </ul>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO (plein écran) ============ -->
+    <section class="hero" style="background-image:url('Planetverte.jpeg')">
+      <div class="hero-voile">
+        <h1 data-i18n="hero-titre">AUTOMATEIT<br>ENGINEERING</h1>
+        <p class="hero-tagline" data-i18n="hero-tagline">La Connaissance et le Leadership au service de la Technologie
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ NOS SERVICES ============ -->
+    <section class="rubrique" id="services">
+      <h2 data-i18n="services-titre">Nos services</h2>
+      <div class="rangee-defilante">
+
+        <article class="carte">
+          <img src="robotAE.jpg" alt="Circuits imprimés" class="carte-image">
+          <h3 data-i18n="srv1-titre">Circuits imprimés</h3>
+          <p data-i18n="srv1-texte">Expertise et support dans la production de circuits imprimés à haute résolution,
+            simples ou multicouches.</p>
+        </article>
+
+        <article class="carte">
+          <img src="srv1-circuits-imprimes.jpg" alt="Pose de composants SMT et THT" class="carte-image">
+          <h3 data-i18n="srv2-titre">Pose SMT / THT</h3>
+          <p data-i18n="srv2-texte">Notre chaîne de pose de composants SMT et nos ateliers de soudure THT au service de
+            votre projet électronique.</p>
+        </article>
+
+        <article class="carte">
+          <img src="srv1-reparation.jpg" alt="Réparation de cartes électroniques" class="carte-image">
+          <h3 data-i18n="srv3-titre">Réparation &amp; clonage</h3>
+          <p data-i18n="srv3-texte">Reproduction et réparation de cartes électroniques introuvables, pour redonner vie à
+            vos systèmes domestiques ou industriels.</p>
+        </article>
+
+        <article class="carte">
+          <img src="srv2-conception-circuits.jpg" alt="Conception de circuits électroniques" class="carte-image">
+          <h3 data-i18n="srv4-titre">Conception de circuits</h3>
+          <p data-i18n="srv4-texte">Création de systèmes automatisés, automatismes embarqués ou installés, sur-mesure
+            pour entreprises et particuliers.</p>
+        </article>
+
+        <article class="carte">
+          <img src="real-coque.jpg" alt="Conception d'emballages et de coques" class="carte-image">
+          <h3 data-i18n="srv5-titre">Emballages &amp; coques</h3>
+          <p data-i18n="srv5-texte">Conception des contenants, emballages et coques d'appareils, pour un rendu
+            esthétique et économique.</p>
+        </article>
+
+        <article class="carte">
+          <img src="srv2-impression3d.jpg" alt="Impression 3D" class="carte-image">
+          <h3 data-i18n="srv6-titre">Impression 3D</h3>
+          <p data-i18n="srv6-texte">Le prototypage à moindre coût pour affiner vos projets avant la production finale.
+          </p>
+        </article>
+
+        <article class="carte">
+          <img src="srv3-import-export.jpg" alt="Import-export Chine-Cameroun" class="carte-image">
+          <h3 data-i18n="srv7-titre">Import-export Chine-Cameroun</h3>
+          <p data-i18n="srv7-texte">Nous ouvrons les portes de la Chine à vos achats et sécurisons vos commandes et
+            livraisons.</p>
+        </article>
+
+
+
+        <article class="carte">
+          <img src="groupe.png" alt="Formation" class="carte-image">
+          <h3 data-i18n="srv9-titre">Formation</h3>
+          <p data-i18n="srv9-texte">Un laboratoire équipé pour transmettre nos connaissances à la jeunesse camerounaise
+            et encourager l'import-substitution.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ ACTUALITÉS (défilantes) ============ -->
+    <section class="rubrique" id="actualites">
+      <h2 data-i18n="actu-titre">Actualités</h2>
+      <div class="rangee-defilante">
+
+        <article class="carte">
+          <p class="carte-etiquette" data-i18n="actu1-tag">Social</p>
+          <img src="aff conference_AE.jpg" alt="Automatisation de la pisciculture" class="carte-image">
+          <h3 data-i18n="actu1-titre">Conférence "Get Your Way"</h3>
+          <p data-i18n="actu1-texte">
+            Orientation scolaire et socioprofessionnelle : TIC, électricité, cybersécurité et réseau
+            informatique, animée par le Dr ASSALA Pascal Dieu Seul. Réservations : 1000 FCFA (élève) /
+            5000 FCFA (autres).
+          </p>
+          <a href="aff_conference_AE.pdf" class="lien-bouton" data-i18n="actu1-lien">Voir l'affiche complète</a>
+        </article>
+
+        <article class="carte">
+          <p class="carte-etiquette" data-i18n="actu2-tag">Technologie</p>
+          <img src="actu-iot-ecran.png" alt="Automatisation de la pisciculture" class="carte-image">
+          <h3 data-i18n="actu2-titre">IoT — Pisciculture connectée</h3>
+          <p data-i18n="actu2-texte">
+            Mise sur pied d'un système électronique pour l'automatisation de la pisciculture, avec suivi
+            par application mobile Android et iOS. Le projet est en développement ; contactez-nous pour
+            l'installation du prototype dans votre bassin dès la fin de l'implémentation.
+          </p>
+        </article>
+
+        <article class="carte">
+          <p class="carte-etiquette" data-i18n="actu3-tag">Relationnel</p>
+          <img src="Captureport1.PNG" alt="Partenariat avec le port de Douala" class="carte-image">
+          <h3 data-i18n="actu3-titre">Nouveaux partenariats</h3>
+          <p data-i18n="actu3-texte">
+            Ce partenariat avec l'atelier navale de l'estuaire de Douala permettra à Automateit Engineering
+            d'assurer la maintenance de leurs machines.
+          </p>
+        </article>
+
+        <article class="carte">
+          <p class="carte-etiquette" data-i18n="actu4-tag">Relationnel</p>
+          <img src="srv3-import-export.jpg" alt="Produit issu du partenariat avec la Chine" class="carte-image">
+          <h3 data-i18n="actu4-titre">Partenariats Chine-Cameroun</h3>
+          <p data-i18n="actu4-texte">
+            Élargissement du réseau de partenaires chinois pour diversifier l'offre de produits et de
+            formations.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ RÉALISATIONS ============ -->
+    <section class="rubrique" id="realisations">
+      <h2 data-i18n="real-titre">Nos réalisations</h2>
+      <div class="rangee-defilante">
+
+        <article class="carte carte-produit">
+          <img src="COFA.jpg" alt="Le COFA, Contrôleur de Forage Automatique" class="carte-image">
+          <p class="carte-texte" data-i18n="real1-texte">
+            <strong>COFA</strong> — Contrôleur de Forage Automatique. Assure la stabilité du système,
+            la continuité de service en eau et la longévité de la pompe.
+          </p>
+        </article>
+
+        <article class="carte carte-produit">
+          <img src="trackeur.jpg" alt="Traceur GPS Automateit Engineering" class="carte-image">
+          <p class="carte-texte" data-i18n="real2-texte">
+            <strong>Traceur GPS</strong> sans fil, sans Internet. Trois ans d'autonomie de batterie,
+            compatible Android et iOS.
+          </p>
+        </article>
+
+        <article class="carte carte-produit">
+          <img src="real-intercom-v2.png" alt="Cartes de système d'intercommunication privé" class="carte-image">
+          <p class="carte-texte" data-i18n="real3-texte">
+            <strong>Cartes de système d'intercommunication privé</strong> — février 2025.
+          </p>
+        </article>
+
+        <article class="carte carte-produit">
+          <img src="estuaire.jpg" alt="Impression 3D pour projet de drone Android" class="carte-image">
+          <p class="carte-texte" data-i18n="real5-texte">
+            <strong>Dépannage et restauration </strong> d'un ordinateur de similatiion de trafics maritimes — 2025,
+            client L'Atelier Naval de l'Estuaire de Douala.
+          </p>
+        </article>
+
+
+
+        <article class="carte carte-produit">
+          <img src="Maisonconn.jpg" alt="Clonage de carte mère pour systèmes automatisés" class="carte-image">
+          <p class="carte-texte" data-i18n="real8-texte">
+            <strong>Montage d'uun prototype de Maison à composants interconnectés</strong> pour la gestion automatisée
+            des systèmes domestiques — novembre 2025.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS (plein écran) ============ -->
+    <section class="rubrique rubrique-bleue plein-ecran" id="apropos">
+      <h2 data-i18n="apropos-titre">À propos</h2>
+      <p data-i18n="apropos-texte">
+        AUTOMATEIT ENGINEERING SARL est une entreprise camerounaise créée en 2015 par le
+        Dr ASSALA PASCAL DIEU SEUL, pionnière dans l'ingénierie, le Hi-Tech et l'automatisation au
+        Cameroun et en Afrique centrale. Partie de la commercialisation du COFA (Contrôleur de Forage
+        Automatique), reconnu par l'OAPI et en Chine, l'entreprise s'est fait une place de qualité dans
+        l'entrepreneuriat, l'automatisation des systèmes et la formation des jeunes, notamment grâce à
+        son partenariat avec la South China University of Technology, Guangzhou College.
+      </p>
+
+      <h2 class="partenaires-titre" data-i18n="partenaires-titre" style="color: var(--vert-clair)">Partenaires</h2>
+      <div class="rangee-logos">
+        <img src="partner-schina.png" alt="South China University of Technology" class="logo-partenaire">
+        <img src="partner-haiyen.png" alt="Hai Yen Computer" class="logo-partenaire">
+        <img src="partner-atelier-naval.png" alt="Atelier Naval de l'Estuaire" class="logo-partenaire">
+        <img src="partner-hilda.png" alt="Hilda" class="logo-partenaire">
+        <img src="partner-jlcpcb.png" alt="JLCPCB" class="logo-partenaire">
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ CONTACT (plein écran) ============ -->
+  <footer class="pied-contact plein-ecran" id="contact"
+    style="background-image: url(logoAE.jpg); background-repeat: no-repeat;background-position: center;background-size: 40%; background-blend-mode: darken;">
+    <h2 data-i18n="contact-titre">Contact</h2>
+    <div class="contact-grille">
+      <a class="contact-case" href="tel:+237696O67515">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.5c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" />
+        </svg>
+        <p><span data-i18n="contact-tel">Nous contacter</span><br>+237 696 06 75 15</p>
+      </a>
+      <a class="contact-case"
+        href="https://www.google.com/maps/search/?api=1&query=Automateit+Engineering+Mfou+Route+Enieg" target="_blank"
+        rel="noopener">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
+        </svg>
+        <p><span data-i18n="contact-lieu">Mfou (Cameroun)</span><br>Route Enieg</p>
+      </a>
+      <a class="contact-case" href="mailto:automateit237@gmail.com">
+        <svg viewBox="0 0 24 24">
+          <path d="M2 4h20v16H2V4zm2 2v.01L12 12l8-5.99V6H4zm16 12V8.2l-8 6-8-6V18h16z" />
+        </svg>
+        <p><span data-i18n="contact-mail">Envoyez un email</span><br>automateit237@gmail.com</p>
+      </a>
+      <div class="contact-case">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 4 2.3-.75 1.3-4.75-2.8V6h1.5v6.4z" />
+        </svg>
+        <p><span data-i18n="contact-horaires">Ouvert</span><br>Lundi–Samedi, 8h–19h</p>
+      </div>
+    </div>
+
+    <div class="reseaux">
+      <a href="https://www.facebook.com/share/p/1EnHLLtouD/" aria-label="Facebook" class="icone-reseau">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.25-1.5 1.55-1.5H16.7V3.7C16.4 3.66 15.4 3.6 14.3 3.6c-2.3 0-3.9 1.4-3.9 4v2.3H7.7V13H10.4v8h3.1z" />
+        </svg>
+      </a>
+      <a href="#" aria-label="Instagram" class="icone-reseau">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8zm4 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.8 6.2a1 1 0 1 1 0 2 1 1 0 0 1 0-2z" />
+        </svg>
+      </a>
+      <a href="https://wa.me/237654054792" aria-label="WhatsApp" class="icone-reseau" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.8-2-1.4-.5-.5-.9-1.1-1.3-1.8-.1-.2 0-.4.1-.5l.4-.5c.1-.1.1-.3 0-.4-.1-.1-.5-1.3-.7-1.7-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z" />
+        </svg>
+      </a>
+    </div>
+
+    <p class="copyright">© 2026 Automateit Engineering SARL</p>
+  </footer>
+
+  <script src="script-1.js"></script>
+</body>
+
+</html>
